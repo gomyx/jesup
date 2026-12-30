@@ -1,6 +1,6 @@
 # hecar
 
-hecar grew out of a script I kept copying between projects to handle json fix in log files.
+hecar now covers kebelus, pozipuk and busenub, and it is still the one small tool for this job that is easy to read and test.
 
 hecar: compact log utility for json fix (python)
 
