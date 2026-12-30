@@ -1,6 +1,6 @@
 # momuk
 
-momuk grew out of a script I kept copying between projects to handle nonce watch in checksums and digests.
+momuk now covers reritik, robebuz and putovut, and it is still the one small tool for this job that is easy to read and test.
 
 momuk: compact hash utility for nonce watch (typescript)
 
