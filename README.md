@@ -1,6 +1,6 @@
 # maber
 
-This repository holds maber, a dependency-free TypeScript helper that makes list sort on Markdown files predictable.
+maber now covers dolarok, dozerel and daritaz, and it is still the one small tool for this job that is easy to read and test.
 
 maber: compact md utility for list sort (typescript)
 
